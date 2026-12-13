@@ -6,7 +6,7 @@ diaryPages.push({
   sections: [
     {id: 'package', title: '选安装包，确认运行环境', body: `
       <p>在 AstrBot 的插件市场搜索「记忆日记」，或打开 <a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/latest">GitHub 最新正式版</a>，在附件中下载名字以 <code>astrbot_plugin_memory_diary</code> 开头的 ZIP。到 WebUI 的「插件」页上传安装，随后重载插件。</p>
-      <aside>这份指南包含 v0.8.0 预览功能。安装前请核对发布页和面板显示的版本。若仍是 v0.7.12，先保留旧机器人，等支持双向绑定的版本再办理。</aside>
+      <aside>要让两个 QQ 入口共用日记，请先保留旧机器人，确认面板中的记忆日记已升级到 <a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/tag/v0.8.0">v0.8.0</a> 或更高版本，再办理<a href="#binding">双向绑定</a>。</aside>
       <ul>
         <li><strong>宿主。</strong>聊天功能支持 AstrBot 4.x。内嵌日记本依赖插件视图和 Web API，建议用 v4.29.3 或更新的 4.x 稳定版。</li>
         <li><strong>平台。</strong>支持 OneBot v11（含 NapCat）、QQ 官方 WebSocket 和 Webhook。先确认当前模型能正常聊天。</li>

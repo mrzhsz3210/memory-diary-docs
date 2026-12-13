@@ -9,7 +9,7 @@ diaryPages.push({
       body: `
         <p><strong>原入口</strong>是你想保留为主本的机器人私聊，<strong>新入口</strong>是要接着用这本日记的另一个私聊。谁先取码，谁就是原入口。下面以 NapCat 为原入口、QQ 官方机器人为新入口。</p>
         <ul>
-          <li>两个机器人都要能收发私聊指令，接入<strong>同一个 AstrBot 实例、同一份插件数据</strong>。支持 OneBot（含 NapCat）和 QQ 官方的 WebSocket、Webhook 接入方式。</li>
+          <li>两个机器人都要能收发私聊指令，接入<strong>同一个 AstrBot 实例、同一份插件数据</strong>。请先<a href="#install">升级记忆日记到 v0.8.0 或更高版本</a>。支持 OneBot v11（含 NapCat）和 QQ 官方机器人（WebSocket / Webhook）。</li>
           <li>插件核对平台实例、机器人账号或 AppID 和实际用户标识。两个入口的实例标识和用户标识都要不同。在同一机器人上换号办不了。</li>
           <li>如果启用了白名单，请管理员先放行两端各自的原始用户 ID。旧入口已停用时，请先恢复。换服务器要先按<a href="#storage/move">备份与迁移说明</a>恢复原数据和密钥。仅凭 QQ 号或昵称无法认领。</li>
         </ul>

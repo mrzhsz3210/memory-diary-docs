@@ -2,7 +2,7 @@
 
 [打开文档站](https://mrzhsz3210.github.io/memory-diary-docs/) · [五分钟上手](https://mrzhsz3210.github.io/memory-diary-docs/#start) · [QQ 双向绑定](https://mrzhsz3210.github.io/memory-diary-docs/#binding) · [插件仓库](https://github.com/mrzhsz3210/astrbot_plugin_memory_diary) · [正式版下载](https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/latest)
 
-站内包含 **v0.8.0 预览**。安装前请核对 GitHub Releases 的正式版本。这个仓库只保存公开说明、界面和插画。页面不会访问 AstrBot 实例，也不接收日记或凭证。
+文档对应[记忆日记 v0.8.0](https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/tag/v0.8.0)。这个仓库只保存公开说明、界面和插画。页面不会访问 AstrBot 实例，也不接收日记或凭证。
 
 ## 本地阅读和部署
 
@@ -19,7 +19,7 @@ GitHub Pages 使用 `main` 分支根目录，保留 `.nojekyll`，不需要安�
 | `guide.js`、`commands.js`、`binding.js` | 使用者教程、指令、QQ 绑定与合并 |
 | `admin.js`、`settings.js` | 安装、隐私、备份、排查和逐项配置 |
 | `integrations.js`、`project.js` | 联动与接口、原理、更新、共建与致谢、反馈及声明 |
-| `assets/` | 首页水彩画、插件图标和站点标志 |
+| `assets/` | 首页水彩画、插件图标、下载破万纪念贺图 |
 
 先核对插件的 `docs/README.md`、`admin-guide.md`、`user-guide.md`、`_conf_schema.json`、`CHANGELOG.md` 和对应实现。预览与正式版分开标识。叙述统一称 TA，实际指令名、配置键和 API 字段照录。
 
@@ -37,7 +37,7 @@ GitHub Pages 使用 `main` 分支根目录，保留 `.nojekyll`，不需要安�
 
 ## 美术来源
 
-插件原图中的没药女士是 CELE杨 的原创角色。沿用了旧站与插件共用的图标，以 WebP 格式保存在 `assets/myrrh.webp`。站点标志为 `assets/mark.svg`。首页插画使用内置图像生成工具制作，文件为 `assets/diary.webp`。
+站点页头、页脚和浏览器标签使用插件仓库的原图 `assets/logo.png`，图中捧书的没药女士是 CELE杨 的原创角色。共建入口使用同图的 WebP 版本 `assets/myrrh.webp`。作者提供的下载破万纪念贺图 `assets/10000.png` 收录在[纪念页](https://mrzhsz3210.github.io/memory-diary-docs/#releases/milestone)。首页插画使用内置图像生成工具制作，文件为 `assets/diary.webp`。
 
 <details>
 <summary>首页插画生成提示词</summary>

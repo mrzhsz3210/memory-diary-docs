@@ -69,24 +69,22 @@
     'admin/config':'coexistence/recommendations','admin/illustration':'writing/illustration',
     'admin/annotation':'writing/margins','admin/external-api':'external','admin/privacy':'privacy',
     'admin/storage':'storage','admin/architecture':'philosophy/mechanics',
-    'admin/troubleshooting':'trouble','admin/feedback':'feedback',admin:'install'
+    'admin/troubleshooting':'trouble','admin/feedback':'feedback',admin:'install',
+    'releases/preview':'releases/v080'
   };
   const home=$('#home'), docs=$('#docs'), article=$('#article'), side=$('#sidebar'), outline=$('#outline');
   side.innerHTML='<a href="#catalog">全部文档</a>'+groups.map(([name,ids])=>
-    `<h3>${name}</h3>`+ids.map(id=>`<a href="#${id}">${pages.get(id).title}${id==='binding'?'<small>预览</small>':''}</a>`).join('')
+    `<h3>${name}</h3>`+ids.map(id=>`<a href="#${id}">${pages.get(id).title}</a>`).join('')
   ).join('');
-  const release='<a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/latest">GitHub Releases</a>';
   let active, sections=[], toc=[], lastSection;
   function render(p) {
     const idx=order.indexOf(p.id);
     function turn(id,label) {
       return id?`<a href="#${id}"><small>${label}</small>${pages.get(id).title}</a>`:'<span></span>';
     }
-    const preview=['binding','settings','commands'].includes(p.id)
-      ? `<aside class="preview"><b>v0.8.0 预览</b>　QQ 双向绑定与群接续为预览功能，下载版本以 ${release} 为准。</aside>` : '';
     article.dataset.page=p.id;
     article.innerHTML=`<div class="crumb"><a href="#home">首页</a>${icon('right')}<a href="#catalog">${p.group||'文档'}</a></div>
-      <h1>${p.title}</h1><p class="lead">${p.intro}</p>${preview}
+      <h1>${p.title}</h1><p class="lead">${p.intro}</p>
       ${p.sections.map(s=>`<section id="part-${s.id}" tabindex="-1">
         <h2>${s.title}<a class="anchor" aria-label="链接到${s.title}" href="#${p.id}/${s.id}">${icon('link')}</a></h2>
         ${s.body}</section>`).join('')}

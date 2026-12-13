@@ -33,6 +33,7 @@ h1,h2,h3 {line-height:1.4}
 .bar-inner {height:calc(var(--bar) - 1px);display:flex;align-items:center;gap:clamp(20px,5vw,76px)}
 .brand,.top-links,.actions,.icon-btn,.open-search,.cta,.hero-links,.eyebrow,.row-title,.row-title a,.tile,.feature-grid a,.for-author,.news a,.crumb,.copy,.input-wrap,.mini-bar button,#drawer>div {display:flex;align-items:center}
 .brand {font:800 23px var(--serif);letter-spacing:1.5px;gap:10px;color:var(--ink);white-space:nowrap}
+.brand img {border-radius:26%;box-shadow:0 0 0 1px var(--stroke)}
 .top-links {height:100%;gap:clamp(17px,2.35vw,36px);font-size:15px;white-space:nowrap}
 .top-links a {height:100%;display:grid;align-items:center;position:relative;font-weight:500}
 .top-links [aria-current] {color:var(--brand);font-weight:650}
@@ -53,7 +54,7 @@ kbd,.input-wrap button {font:12px var(--sans);min-width:40px;padding:3px 5px;bac
 .eyebrow {color:var(--brand);font-size:14px;letter-spacing:.7px;font-weight:600;gap:12px}
 .eyebrow span {display:flex;align-items:center;gap:8px}
 .eyebrow span::before {content:"";height:15px;width:15px;background:var(--brand);clip-path:polygon(50% 0,65% 35%,100% 50%,65% 65%,50% 100%,35% 65%,0 50%,35% 35%)}
-.eyebrow a,.feature-grid small,.side small,#drawer small {font:600 12px/1.7 var(--sans);border-radius:5px;background:var(--tint);color:var(--brand);letter-spacing:0;padding:2px 8px}
+.eyebrow a {font:600 12px/1.7 var(--sans);border-radius:5px;background:var(--tint);color:var(--brand);letter-spacing:0;padding:2px 8px}
 .eyebrow a:hover {text-decoration:underline}
 .hero h1 {margin:18px 0 24px;font:800 clamp(48px,5vw,72px)/1.28 var(--serif);letter-spacing:.05em;color:var(--ink)}
 .hero em {font-style:normal;color:var(--brand);position:relative}
@@ -97,9 +98,23 @@ kbd,.input-wrap button {font:12px var(--sans);min-width:40px;padding:3px 5px;bac
 .feature-grid div {flex:1}
 .feature-grid a>.icon:last-child {width:16px;color:var(--soft)}
 .latest {padding:52px 0 66px}
-.news {display:grid;grid-template-columns:1.45fr 1fr;gap:5%}
+.milestone {display:flex;align-items:center;justify-content:center;gap:clamp(40px,6vw,90px);background:linear-gradient(120deg,#f7e8f13b,var(--tint)),var(--wash);border-radius:18px;padding:34px 5%;margin-bottom:30px}
+.milestone .print {display:block;width:clamp(150px,17vw,211px);flex:none;transform:rotate(-4deg);border:7px solid white;box-shadow:0 6px 18px #29175228;position:relative}
+.milestone .print::before {content:"";position:absolute;top:-16px;left:28%;width:44%;height:16px;background:#ffe2adcd;transform:rotate(5deg)}
+.milestone .print:hover {transform:rotate(-1deg) translateY(-2px)}
+.milestone img,.poster img {display:block;width:100%;height:auto}
+.milestone time {font-size:14px;color:var(--soft)}
+.milestone h3 {font:800 clamp(26px,2.8vw,38px)/1.4 var(--serif);margin:9px 0}
+.milestone p {max-width:32em;line-height:1.95}
+.milestone strong,.milestone p span,#part-milestone strong {white-space:nowrap}
+.milestone div a {display:inline-flex;align-items:center;gap:5px;margin-top:12px;font-size:15px;font-weight:600;color:var(--brand)}
+.milestone div a:hover {text-decoration:underline;text-underline-offset:.25em}
+.milestone .icon {width:17px}
+.poster {display:block;width:min(100%,455px);margin:22px auto;text-align:center;font-size:14px}
+.poster img {border-radius:12px;margin-bottom:8px}
+.news {display:grid;grid-template-columns:1.45fr 1fr;gap:5%;align-items:center}
 .news>div a {padding:12px 0;border-bottom:1px solid var(--stroke);gap:20px}
-.news time,.version {min-width:100px;color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums}
+.version {min-width:100px;color:var(--soft);font-size:14px;font-variant-numeric:tabular-nums}
 .for-author {background:var(--wash);border-radius:16px;padding:26px;gap:20px}
 .for-author img {border-radius:50%}
 .for-author a {display:inline-flex;font-size:14px;color:var(--brand);margin:12px 15px 0 0}
@@ -116,7 +131,6 @@ footer a:not(.brand) {display:block;width:fit-content;padding:3px 0}
 .side,#outline {position:sticky;top:var(--bar);padding:30px 0;overflow-y:auto;max-height:calc(100dvh - var(--bar));overscroll-behavior:contain;scrollbar-width:thin;scrollbar-color:var(--edge) transparent}
 .side h3,#outline h3,#drawer nav h3 {font-size:14px;margin:24px 12px 7px}
 .side a,#outline a,#drawer nav a {display:block;font-size:14px;padding:6px 12px;border-radius:7px;color:var(--soft)}
-.side small,#drawer small {margin-left:6px;padding:1px 5px}
 .side [aria-current],.side a:hover,#drawer nav a:hover,#drawer nav [aria-current] {background:var(--tint);color:var(--brand);font-weight:600}
 #outline h3 {margin-top:4px}
 #outline a {border-left:2px solid var(--stroke);border-radius:0;line-height:1.6;padding-block:6px}
@@ -144,7 +158,6 @@ article .anchor {display:inline-flex;align-items:center;vertical-align:middle;pa
 article h2:hover .anchor,.anchor:focus {opacity:1}
 article aside,blockquote {display:block;background:var(--wash);border-left:3px solid #969aeb;border-radius:0 10px 10px 0;padding:16px 20px;margin:22px 0}
 article aside {font-size:15px}
-article .preview {border-color:var(--gold)}
 blockquote {font:500 18px/2.1 var(--serif)}
 cite {display:block;text-align:right;font-style:normal}
 article code {font: .92em/1.65 var(--mono);background:var(--wash);border:1px solid var(--stroke);border-radius:5px;box-decoration-break:clone;-webkit-box-decoration-break:clone;padding:2px 4px;overflow-wrap:anywhere;color:var(--brand-strong)}
@@ -236,7 +249,6 @@ mark {background:#ffe6a9;color:#513700}
   .news {gap:18px;grid-template-columns:1fr}
   .feature-grid {gap:0 3%}
   .feature-grid a {gap:10px;font-size:16px}
-  .feature-grid small {display:none}
 }
 @media(max-width:720px){
   :root {--bar:60px}
@@ -273,8 +285,13 @@ mark {background:#ffe6a9;color:#513700}
   .feature-grid {gap:0}
   .feature-grid a {padding:16px 0;gap:14px}
   .feature-grid a>.icon:first-child {width:21px}
+  .milestone {flex-direction:column;gap:26px;padding:32px 20px 22px;margin-bottom:14px;text-align:center}
+  .milestone .print {width:min(80%,220px)}
+  .milestone time {font-size:13px}
+  .milestone h3 {font-size:clamp(21px,6vw,27px)}
+  .milestone p {font-size:15px;text-wrap:pretty;text-align:left}
   .news>div a {font-size:14px;gap:6px;align-items:baseline}
-  .news time,.version {min-width:90px;font-size:13px}
+  .version {min-width:65px;font-size:13px}
   .for-author {padding:20px;gap:14px}
   .for-author img {width:60px;height:60px}
   .for-author a {margin:6px 10px 0 0}

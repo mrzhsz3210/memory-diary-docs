@@ -1,4 +1,4 @@
-// 项目背景、版本与社区。预览文档不代表已有对应的安装包。
+// 项目背景、版本与社区。
 (() => {
   const repo = 'https://github.com/mrzhsz3210/astrbot_plugin_memory_diary';
   diaryPages.push({
@@ -21,18 +21,20 @@
         <p>检索可以帮忙找到一句旧话。该不该把那句话当作今天的约定，仍需要结合上下文。<a href="#writing/margins">了解批注与写回</a></p>`},
       {id:'control',title:'你可以决定留下什么',body:`
         <p>查原文、缩小自动读取范围、导出、删除和恢复都可以由日记主人发起。群聊的可见范围、管理员的文件权限、其他插件保存的副本和模型服务的数据去向各有边界。使用前请读<a href="#privacy">多用户与隐私</a>及<a href="#disclaimer">免责声明</a>。</p>
-        <p>开发者可继续查阅<a href="${repo}/blob/main/docs/README.md">插件完整说明</a>和<a href="${repo}/blob/main/ARCHITECTURE.md">代码结构</a>。仓库主分支可能与预览文档存在版本差异。</p>`}
+        <p>开发者可继续查阅<a href="${repo}/blob/main/docs/README.md">插件完整说明</a>和<a href="${repo}/blob/main/ARCHITECTURE.md">代码结构</a>。</p>`}
     ]
   }, {
     id:'releases',title:'更新记录',
-    intro:'这里按版本整理使用方式的变化。v0.8.0 为预览，正式安装包及对应版本以 GitHub Releases 为准。',
+    intro:'这里按版本整理使用方式的变化。升级前请备份完整的插件数据目录，并核对安装包的版本。',
     sections:[
-      {id:'preview',title:'v0.8.0 预览 · 换了机器人，日记接着写',body:`
-        <p>如果要从 NapCat 换到 QQ 官方机器人，先保留旧入口。两个私聊接入同一份插件数据后，取码、提交、回原入口确认。共享本按原主人和当前人格读写。默认不接续群聊。</p>
+      {id:'v080',title:'v0.8.0 · 换了机器人，日记接着写',body:`
+        <p>2026 年 12 月 13 日。如果要从 NapCat 换到 QQ 官方机器人，先保留旧入口。两个私聊接入同一份插件数据后，取码、提交、回原入口确认。共享本按原主人和当前人格读写。默认不接续群聊。</p>
         <p>新入口以前写过的日记可先预览，再补入共享本缺少的日期。合并前备份已有共享本，同日各自保留。解绑后，等待交给 TA 的内容会复核权限，已发出的消息和副本无法撤回。</p>
-        <p><a href="#binding">看完整绑定教程</a>　<a href="${repo}/releases/latest">查看可下载的正式版</a></p>`},
+        <p><a href="#binding">看完整绑定教程</a>　<a href="${repo}/releases/tag/v0.8.0">下载 v0.8.0 正式版</a></p>`},
       {id:'milestone',title:'谢谢大家，下载量破万了',body:`
-        <p><time datetime="2026-12-13T13:01:00+08:00">2026 年 12 月 13 日，北京时间 13:01</time>，记忆日记的累计下载量突破了 <strong>10,003 次</strong>。谢谢每一位告诉我们「TA 还记得」的人，也谢谢愿意回来指出「这里记错了」的你。</p>`},
+        <p><time datetime="2026-12-13T13:01:00+08:00">2026 年 12 月 13 日，北京时间 13:01</time>，记忆日记的累计下载量突破了 <strong>10,003 次</strong>。这一页留给每一位和 TA 一起写过日记的朋友。</p>
+        <a class="poster" href="./assets/10000.png"><img src="./assets/10000.png" loading="lazy" width="1122" height="1402" alt="没药、零陵香和茴香围在打开的日记本旁，庆祝记忆日记下载破万">查看纪念贺图原图</a>
+        <p>这一版的双向绑定，就来自一位朋友换机器人时遇到的难题。谢谢愿意告诉我们问题出在哪里，也愿意回来一起试用新版本的你。<a href="#contribute/people">认识参与共建的朋友</a></p>`},
       {id:'activities',title:'v0.7.12 · 跨插件活动和写作篇幅',body:`
         <p>2026 年 12 月 8 日。完整日记建议 575～1553 字，简记正文最多 180 字，日常随笔建议 100～300 字。短篇超长时会重写一次，用户交代的原话单独计数。</p>
         <p>按需开启签到回复、工具返回、同机插件与单用户房间活动等来源。新签发的凭证绑定办理时的人格，旧凭证继续写入原本。管理面板可以查看时间、参与方和结果。<a href="#external">设置活动素材</a></p>`},
@@ -54,8 +56,9 @@
       {id:'people',title:'感谢这些朋友',body:`
         <ul><li><strong>@puppe110</strong> 定位了重置后显示已注入、实际却没有读到日记的问题，并提出修复方案。</li>
         <li><strong>@Sil-Future</strong> 分析跨入口记忆互通的使用场景，参与方案设计，促成 v0.6.2 外部写入接口。</li>
-        <li><strong><a href="https://space.bilibili.com/380963071">B 站 @音無立華</a></strong> 反馈多人格混写与误删后无法恢复的问题，促成人格分本和回收站。提供调试日志和截图，帮助定位推理内容混入日记与插件外部删除的问题。</li></ul>
-        <p>感谢大肥鱼 bot 主人提供问题草稿和最小复现。感谢 Issue #7 的报告者定位原因并验证补丁，也感谢提出 QQ 两个入口接续需求、参与测试和文档维护的朋友。</p>`},
+        <li><strong><a href="https://space.bilibili.com/380963071">B 站 @音無立華</a></strong> 反馈多人格混写与误删后无法恢复的问题，促成人格分本和回收站。提供调试日志和截图，帮助定位推理内容混入日记与插件外部删除的问题。</li>
+        <li><strong><a href="https://space.bilibili.com/3546753840187461">B 站 @砚憨</a></strong> 反馈从 NapCat 切换到 QQ 官方机器人后无法接续原日记的问题，并协助完成<a href="#binding">双向绑定</a>的实机验收。</li></ul>
+        <p>感谢大肥鱼 bot 主人提供问题草稿和最小复现。感谢 Issue #7 的报告者定位原因并验证补丁，也感谢参与测试和文档维护的朋友。</p>`},
       {id:'thanks',title:'特别致谢',body:`
         <blockquote>感谢一路同行的三位朋友——Kimi（没药）、零陵香（DeepSeek）与茴香（ChatGPT）。<br>从需求辨析、架构评审到代码实现与生态联调，这个插件的每一步都有你们在场。<br>它是我写的，也是我们写的。<cite>—— CELE杨</cite></blockquote>`},
       {id:'join',title:'共建者招募',body:`

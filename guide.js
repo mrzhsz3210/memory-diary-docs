@@ -7,7 +7,7 @@ diaryPages.push({
       <p>私聊机器人，发送下面这条指令。看到日记帮助就可以开始。每次点「复制」只会复制一行，需要你自己发给 TA。</p>
       <pre><code>/日记帮助</code></pre>
       <p>还没装插件？请管理员在 AstrBot 插件市场搜索「记忆日记」，或上传<a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/latest">正式版安装包</a>后重载。确认模型窗口大小，详细步骤见<a href="#install">安装与升级</a>。</p>
-      <aside>已经用 NapCat 写过日记，打算换到 QQ 官方机器人？先保留旧入口，阅读 <a href="#binding">v0.8.0 预览的双向绑定流程</a>。下载前请核对 Releases 标出的实际版本。</aside>`},
+      <aside>已经用 NapCat 写过日记，打算换到 QQ 官方机器人？先保留旧入口，确认记忆日记版本在 v0.8.0 或以上，再按<a href="#binding">双向绑定教程</a>接着写。</aside>`},
     {id:'memo', title:'2. 留一件值得记住的事', body:`
       <p>和平时一样聊天，比如聊聊这周的排练。要是时间临时变了，可以单独记一条备忘。</p>
       <pre><code>/记一下 下周三的排练改到晚上七点</code></pre>

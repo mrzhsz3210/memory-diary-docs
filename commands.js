@@ -114,7 +114,7 @@ diaryPages.push({
     },
     {
       id: 'link',
-      title: '绑定、合并与解绑 QQ 入口（预览）',
+      title: '绑定、合并与解绑 QQ 入口',
       body: `
         <pre><code>/绑定日记</code></pre>
         <p><strong>原入口私聊</strong> · 取码后把 <code>/绑定日记 绑定码</code> 整行发到新入口私聊，核对后再把 <code>/绑定日记 确认 回执</code> 发回原入口。从取码起共 10 分钟。确认即授权新入口读写、删除、恢复和导出共享本。别名 <code>/diary_bind</code>。</p>

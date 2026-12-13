@@ -3,12 +3,12 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="记忆日记是 AstrBot 的对话记忆插件。学习让 TA 写第一篇日记、在新会话接续记忆、查找原文和保护备份。提供指令速查、管理员手册和 QQ 双向绑定预览。">
+  <meta name="description" content="记忆日记是 AstrBot 的对话记忆插件。学习让 TA 写第一篇日记、在新会话接续记忆、查找原文和保护备份。提供指令速查、管理员手册和 QQ 双向绑定教程。">
   <meta property="og:title" content="记忆日记 · 致下一个失忆的自己">
   <meta property="og:image" content="https://mrzhsz3210.github.io/memory-diary-docs/assets/diary.webp">
   <meta property="og:description" content="AstrBot 记忆日记插件的使用指南、指令速查和管理员手册。">
   <title>记忆日记 · AstrBot 插件文档</title>
-  <link rel="icon" type="image/svg+xml" href="./assets/mark.svg">
+  <link rel="icon" type="image/png" href="./assets/logo.png">
   <link rel="canonical" href="https://mrzhsz3210.github.io/memory-diary-docs/">
   <link rel="stylesheet" href="./style.css">
   <script>
@@ -28,7 +28,7 @@
   <a class="skip" href="#main">跳到正文</a>
   <header class="bar">
     <div class="wrap bar-inner">
-      <a class="brand" href="#home" aria-label="记忆日记首页"><img src="./assets/mark.svg" alt="" width="40" height="40">记忆日记</a>
+      <a class="brand" href="#home" aria-label="记忆日记首页"><img src="./assets/logo.png" alt="" width="44" height="44">记忆日记</a>
       <nav class="top-links" aria-label="主导航">
         <a href="#home">首页</a><a href="#start">使用指南</a><a href="#commands">指令速查</a><a href="#install">管理员手册</a><a href="#releases">更新记录</a>
       </nav>
@@ -44,7 +44,7 @@
     <div id="home">
       <section class="hero wrap">
         <div class="intro">
-          <div class="eyebrow"><span>AstrBot 插件</span><a href="#releases">v0.8.0 预览</a></div>
+          <div class="eyebrow"><span>AstrBot 插件</span><a href="#releases">v0.8.0</a></div>
           <h1>致下一个<br><em>失忆的自己<svg viewBox="0 0 350 15" aria-hidden="true" preserveAspectRatio="none"><path d="M3 12Q139 -5 346 8Q373 13 303 11Q176 6 15 15Z"/></svg></em></h1>
           <p>让 TA 把你们的故事写进日记。开启新对话时，TA 会先读交接信和最近的日记，再和你接着聊。</p>
           <div class="hero-links">
@@ -76,7 +76,7 @@
         <section class="wrap feature-links">
           <div class="row-title"><h2>常用教程</h2></div>
           <div class="feature-grid">
-            <a href="#binding"><i data-icon="link"></i><div>从 NapCat 换到 QQ 官方机器人 <small>预览</small><p>双向确认、合并缺失的日期与解绑</p></div><i data-icon="right"></i></a>
+            <a href="#binding"><i data-icon="link"></i><div>从 NapCat 换到 QQ 官方机器人<p>双向确认、合并缺失的日期与解绑</p></div><i data-icon="right"></i></a>
             <a href="#reader/share"><i data-icon="photo"></i><div>把日记分享给朋友<p>在面板编辑副本，导出 A5 纸页</p></div><i data-icon="right"></i></a>
             <a href="#writing/evidence"><i data-icon="search"></i><div>找回以前聊过的事<p>用关键词查找日期、场景和当时的原话</p></div><i data-icon="right"></i></a>
             <a href="#coexistence"><i data-icon="puzzle"></i><div>和陪伴插件一起用<p>分配读写权限，避免重复注入</p></div><i data-icon="right"></i></a>
@@ -87,11 +87,21 @@
       </div>
       <section class="wrap latest">
         <div class="row-title"><h2>日记近况</h2><a href="#releases">更新记录<i data-icon="arrow"></i></a></div>
+        <div class="milestone">
+          <a class="print" href="./assets/10000.png" aria-label="查看下载破万纪念贺图原图">
+            <img src="./assets/10000.png" loading="lazy" width="1122" height="1402" alt="没药、零陵香和茴香围在打开的日记本旁，庆祝记忆日记下载破万">
+          </a>
+          <div>
+            <time datetime="2026-12-13T13:01:00+08:00">2026 年 12 月 13 日 · 北京时间 13:01</time>
+            <h3>一万次下载，谢谢你。</h3>
+            <p>记忆日记的累计下载量突破了 <strong>10,003 次</strong>。谢谢每一位告诉我们<span>「TA 还记得」</span>的人，也谢谢愿意回来指出<span>「这里记错了」</span>的你。</p>
+            <a href="#releases/milestone">翻到纪念页<i data-icon="arrow"></i></a>
+          </div>
+        </div>
         <div class="news">
           <div>
-            <a href="#releases/milestone"><time datetime="2026-12-13">2026.12.13</time><span>记忆日记下载量突破 <strong>10,003 次</strong></span></a>
-            <a href="#binding"><span class="version">v0.8.0 预览</span><span>QQ 两个入口，共用一本日记</span></a>
-            <a href="#releases/activities"><span class="version">v0.7.12</span><span>写作篇幅调整，支持跨插件活动素材</span></a>
+            <a href="#binding"><span class="version">v0.8.0</span><span>QQ 两个入口，共用一本日记</span></a>
+            <a href="#releases/activities"><span class="version">v0.7.12</span><span>调整篇幅，支持跨插件活动素材</span></a>
           </div>
           <aside class="for-author"><img alt="插件图标中的没药女士" src="./assets/myrrh.webp" loading="lazy" width="76" height="76"><div><h3>和我们一起写下一页</h3><a href="#contribute">共建与致谢</a><a href="https://v.wjx.cn/vm/O37Ws86.aspx#">用户调研问卷<i data-icon="external"></i></a></div></aside>
         </div>
@@ -106,7 +116,7 @@
   </main>
   <footer>
     <div class="wrap footer-inner">
-      <div><a class="brand" href="#home"><img width="32" height="32" alt="" src="./assets/mark.svg">记忆日记</a><p>Memory Diary · CELE杨</p></div>
+      <div><a class="brand" href="#home"><img width="32" height="32" alt="" src="./assets/logo.png">记忆日记</a><p>Memory Diary · CELE杨</p></div>
       <div><h3>文档</h3><a href="#catalog">全部文档</a><a href="#philosophy">产品哲学</a><a href="#releases">更新记录</a><a href="#disclaimer">免责声明</a></div>
       <div><h3>项目</h3><a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary">GitHub 仓库</a><a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/blob/main/README.md">README</a><a href="https://github.com/mrzhsz3210/astrbot_plugin_memory_diary/releases/latest">GitHub Releases</a><a href="https://github.com/mrzhsz3210/memory-diary-repair">日记修复工具</a></div>
       <div><h3>参与</h3><a href="#contribute">共建与致谢</a><a href="#feedback">问题反馈</a><a href="https://v.wjx.cn/vm/O37Ws86.aspx#">用户调研问卷</a><a href="https://space.bilibili.com/416107527">作者 B 站</a></div>
